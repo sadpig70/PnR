@@ -1,0 +1,22 @@
+{
+  "project": "PnR",
+  "version": "0.1",
+  "mode": "lightweight_pgf",
+  "summary": {
+    "done": 7,
+    "total": 7
+  },
+  "nodes": {
+    "CreatePGFArtifacts": "done",
+    "DefineSchema": "done",
+    "BuildPrototype": "done",
+    "AddSamples": "done",
+    "ExpandOnboardingDocs": "done",
+    "ApplyReviewPatch": "done",
+    "VerifyRun": "done"
+  },
+  "boundary": {
+    "production_aox_certified": false,
+    "legal_certification": false
+  }
+}

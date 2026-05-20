@@ -1,0 +1,103 @@
+schema:
+  name: pnr_event
+  abbreviation: PnR
+  expansion: Proof of Non-Response
+  version: "0.1"
+  format: csv
+  purpose: Convert warning-response events into auditable non-response evidence.
+  row_granularity: One row equals one warning-response event, not a whole controversy.
+required_fields:
+  - event_id
+  - domain
+  - warning_source
+  - actor
+  - actor_type
+  - warning_at
+  - deadline_at
+  - response_at
+  - response_type
+  - response_quality
+  - risk_severity
+  - evidence_strength
+  - jurisdiction_complexity
+  - impacted_population
+fields:
+  event_id:
+    type: string
+    description: Stable event identifier. Keep stable across reruns.
+  domain:
+    type: string
+    description: Domain or system where the warning occurred, such as space_traffic or ai_bio.
+  warning_source:
+    type: string
+    description: Body, system, publication, or actor that issued the warning.
+  actor:
+    type: string
+    description: Organization expected to respond. Avoid vague names when a specific body is known.
+  actor_type:
+    type: string
+    examples: [operator, regulator, insurer, exchange, lab, standards_body, consortium]
+    description: Functional class of the expected responder.
+  warning_at:
+    type: datetime
+    format: ISO-8601
+    description: Timestamp when the warning, request, or alert was issued.
+  deadline_at:
+    type: datetime
+    format: ISO-8601
+    description: Timestamp by which response should have occurred.
+  response_at:
+    type: datetime_or_blank
+    description: blank means no response was observed
+  response_type:
+    type: string
+    examples: [none, mitigation_plan, acknowledgement_only, no_jurisdiction_claim, denial_only]
+    description: Categorical response behavior. Some values map to deflective_response.
+  response_quality:
+    type: number
+    range: [0, 1]
+    description: 0 means useless or evasive, 1 means complete and timely
+  risk_severity:
+    type: number
+    range: [0, 10]
+    description: Domain harm if the warning is ignored.
+  evidence_strength:
+    type: number
+    range: [0, 1]
+    description: Confidence that the warning and observed response behavior are real.
+  jurisdiction_complexity:
+    type: number
+    range: [0, 1]
+    description: How easy it is for actors to deflect responsibility across institutional boundaries.
+  impacted_population:
+    type: integer
+    description: estimated people, assets, or counterparties exposed
+  notes:
+    type: string
+    required: false
+    description: Human-readable caveat, evidence note, or scoring rationale.
+outputs:
+  event_scores:
+    - non_response_score
+    - proof_class
+    - accountability_tier
+  actor_rollups:
+    - mean_score
+    - max_score
+    - silent_count
+    - late_count
+    - deflective_count
+validation_rules:
+  - event_id should be unique within a file.
+  - warning_at and deadline_at must be parseable ISO-8601 timestamps.
+  - timezone-aware timestamps ending in Z or an explicit offset are preferred.
+  - response_at may be blank only when no response was observed.
+  - response_quality, evidence_strength, and jurisdiction_complexity must be between 0 and 1.
+  - risk_severity must be between 0 and 10.
+  - impacted_population must be non-negative.
+  - actor names are exact-string rollup keys in the MVP; keep spelling consistent.
+boundary:
+  legal_certification: false
+  production_aox_certified: false
+  use_as: [audit_prioritization, investigation_queueing, governance_design_evidence]
+  do_not_use_as: [legal_liability_determination, regulatory_approval, investment_advice]

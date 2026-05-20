@@ -1,0 +1,100 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-05-20T00:00:00+00:00",
+  "source": "examples\\sample_events.csv",
+  "event_scores": [
+    {
+      "event_id": "PNR-S-002",
+      "domain": "ai_bio",
+      "actor": "AI-bio consortium",
+      "actor_type": "consortium",
+      "proof_class": "deflective_response",
+      "non_response_score": 99.6,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.9,
+        "evidence": 0.88,
+        "delay": 1.0,
+        "jurisdiction": 0.9,
+        "impact": 0.95
+      },
+      "notes": "Actor claimed no authority over design-to-deployment loop."
+    },
+    {
+      "event_id": "PNR-S-001",
+      "domain": "space_traffic",
+      "actor": "LATAM cubesat operator",
+      "actor_type": "operator",
+      "proof_class": "silent_non_response",
+      "non_response_score": 94.33,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.8,
+        "evidence": 0.92,
+        "delay": 1.0,
+        "jurisdiction": 0.7,
+        "impact": 0.186
+      },
+      "notes": "No maneuver response within 24 hours."
+    },
+    {
+      "event_id": "PNR-S-003",
+      "domain": "critical_minerals",
+      "actor": "commodity exchange",
+      "actor_type": "exchange",
+      "proof_class": "adequate_response",
+      "non_response_score": 31.13,
+      "accountability_tier": "low",
+      "components": {
+        "risk": 0.7,
+        "evidence": 0.8,
+        "delay": 0.15,
+        "jurisdiction": 0.65,
+        "impact": 0.391
+      },
+      "notes": "Timely response with partial mitigation."
+    }
+  ],
+  "actor_rollups": [
+    {
+      "actor": "AI-bio consortium",
+      "events": 1,
+      "mean_score": 99.6,
+      "max_score": 99.6,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 1,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "LATAM cubesat operator",
+      "events": 1,
+      "mean_score": 94.33,
+      "max_score": 94.33,
+      "silent_count": 1,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "commodity exchange",
+      "events": 1,
+      "mean_score": 31.13,
+      "max_score": 31.13,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "low"
+    }
+  ],
+  "validation": {
+    "strict": true,
+    "errors": [],
+    "warnings": [],
+    "skipped_rows": []
+  },
+  "boundary": {
+    "legal_certification": false,
+    "production_aox_certified": false
+  }
+}

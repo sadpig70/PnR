@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">PnR Proof of Non-Response infographic</title>
+  <desc id="desc">A visual summary of the PnR pipeline from warning notice to proof class, score, and actor rollup.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="0.55" stop-color="#17252f"/>
+      <stop offset="1" stop-color="#25313b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#19c37d"/>
+      <stop offset="1" stop-color="#63d2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <style>
+      .title { font: 700 56px Arial, sans-serif; fill: #f7fbff; }
+      .subtitle { font: 400 24px Arial, sans-serif; fill: #bfd3df; }
+      .label { font: 700 21px Arial, sans-serif; fill: #f7fbff; }
+      .body { font: 400 17px Arial, sans-serif; fill: #c9d8df; }
+      .small { font: 400 14px Arial, sans-serif; fill: #a9bdc8; }
+      .mono { font: 700 16px Consolas, monospace; fill: #101820; }
+      .card { fill: #20323d; stroke: #385364; stroke-width: 1.5; rx: 14; filter: url(#shadow); }
+      .pill { fill: url(#accent); rx: 18; }
+      .line { stroke: #63d2ff; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .muted-line { stroke: #6f8794; stroke-width: 2; fill: none; stroke-dasharray: 6 8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="54" y="42" width="1092" height="546" rx="26" fill="#111d24" stroke="#2c4452" stroke-width="2"/>
+
+  <text x="82" y="105" class="title">PnR</text>
+  <text x="218" y="100" class="subtitle">Proof of Non-Response</text>
+  <text x="84" y="142" class="subtitle">Silence, delay, and deflection become auditable accountability evidence.</text>
+
+  <rect x="86" y="181" width="172" height="42" class="pill"/>
+  <text x="109" y="208" class="mono">warning event</text>
+  <path d="M263 202 H328" class="line"/>
+  <path d="M318 190 L334 202 L318 214" class="line"/>
+
+  <rect x="346" y="168" width="212" height="88" class="card"/>
+  <text x="372" y="202" class="label">1. Capture</text>
+  <text x="372" y="230" class="body">actor, deadline,</text>
+  <text x="372" y="252" class="body">response evidence</text>
+
+  <path d="M564 213 H630" class="line"/>
+  <path d="M620 201 L636 213 L620 225" class="line"/>
+
+  <rect x="650" y="168" width="232" height="88" class="card"/>
+  <text x="676" y="202" class="label">2. Classify</text>
+  <text x="676" y="230" class="body">silent, late, deflective,</text>
+  <text x="676" y="252" class="body">or adequate response</text>
+
+  <path d="M888 213 H954" class="line"/>
+  <path d="M944 201 L960 213 L944 225" class="line"/>
+
+  <rect x="976" y="168" width="138" height="88" class="card"/>
+  <text x="1000" y="202" class="label">3. Score</text>
+  <text x="1000" y="230" class="body">0-100</text>
+  <text x="1000" y="252" class="body">risk signal</text>
+
+  <rect x="98" y="312" width="286" height="168" class="card"/>
+  <text x="126" y="350" class="label">Proof Classes</text>
+  <text x="126" y="386" class="body">silent_non_response</text>
+  <text x="126" y="414" class="body">late_response</text>
+  <text x="126" y="442" class="body">deflective_response</text>
+  <text x="126" y="470" class="body">adequate_response</text>
+
+  <rect x="458" y="312" width="286" height="168" class="card"/>
+  <text x="486" y="350" class="label">Score Components</text>
+  <text x="486" y="386" class="body">risk severity + evidence</text>
+  <text x="486" y="414" class="body">delay factor + jurisdiction</text>
+  <text x="486" y="442" class="body">impact scale</text>
+  <text x="486" y="470" class="small">adequate responses reduce the score</text>
+
+  <rect x="818" y="312" width="286" height="168" class="card"/>
+  <text x="846" y="350" class="label">Outputs</text>
+  <text x="846" y="386" class="body">event-level JSON</text>
+  <text x="846" y="414" class="body">actor rollup table</text>
+  <text x="846" y="442" class="body">Markdown audit report</text>
+  <text x="846" y="470" class="small">not legal certification</text>
+
+  <path d="M240 301 C300 276 386 276 452 312" class="muted-line"/>
+  <path d="M766 301 C720 274 638 274 600 312" class="muted-line"/>
+  <path d="M1045 268 C1045 285 1008 296 960 312" class="muted-line"/>
+
+  <rect x="84" y="525" width="1032" height="34" rx="17" fill="#192a33" stroke="#334c5b"/>
+  <text x="112" y="548" class="small">Use PnR for audit prioritization and governance design evidence. Do not use it as legal liability, regulatory approval, investment advice, or safety certification.</text>
+</svg>

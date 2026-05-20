@@ -1,0 +1,235 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-05-20T00:00:00+00:00",
+  "source": "data\\pilot_events_20260520.csv",
+  "event_scores": [
+    {
+      "event_id": "PNR-2026-003",
+      "domain": "ai_bio",
+      "actor": "AI-bio consortium",
+      "actor_type": "consortium",
+      "proof_class": "deflective_response",
+      "non_response_score": 99.6,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.9,
+        "evidence": 0.88,
+        "delay": 1.0,
+        "jurisdiction": 0.9,
+        "impact": 0.95
+      },
+      "notes": "Actor claimed no authority over design-to-deployment loop."
+    },
+    {
+      "event_id": "PNR-2026-004",
+      "domain": "telehealth",
+      "actor": "platform licensing board",
+      "actor_type": "regulator",
+      "proof_class": "silent_non_response",
+      "non_response_score": 97.52,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.72,
+        "evidence": 0.73,
+        "delay": 1.0,
+        "jurisdiction": 0.84,
+        "impact": 1.0
+      },
+      "notes": "No owner for cross-border clinical-record dispute."
+    },
+    {
+      "event_id": "PNR-2026-007",
+      "domain": "digital_currency",
+      "actor": "central bank working group",
+      "actor_type": "standards_body",
+      "proof_class": "deflective_response",
+      "non_response_score": 95.34,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.86,
+        "evidence": 0.81,
+        "delay": 1.0,
+        "jurisdiction": 0.88,
+        "impact": 0.876
+      },
+      "notes": "Jurisdiction deflection after deadline."
+    },
+    {
+      "event_id": "PNR-2026-001",
+      "domain": "space_traffic",
+      "actor": "LATAM cubesat operator",
+      "actor_type": "operator",
+      "proof_class": "silent_non_response",
+      "non_response_score": 94.33,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.8,
+        "evidence": 0.92,
+        "delay": 1.0,
+        "jurisdiction": 0.7,
+        "impact": 0.186
+      },
+      "notes": "No maneuver response within 24 hours."
+    },
+    {
+      "event_id": "PNR-2026-008",
+      "domain": "robotics_safety",
+      "actor": "robotics safety lab",
+      "actor_type": "lab",
+      "proof_class": "silent_non_response",
+      "non_response_score": 82.69,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.69,
+        "evidence": 0.7,
+        "delay": 1.0,
+        "jurisdiction": 0.55,
+        "impact": 0.259
+      },
+      "notes": "No disclosure of near-miss telemetry."
+    },
+    {
+      "event_id": "PNR-2026-002",
+      "domain": "space_traffic",
+      "actor": "small-sat regulator",
+      "actor_type": "regulator",
+      "proof_class": "deflective_response",
+      "non_response_score": 81.45,
+      "accountability_tier": "critical",
+      "components": {
+        "risk": 0.75,
+        "evidence": 0.78,
+        "delay": 1.0,
+        "jurisdiction": 0.65,
+        "impact": 0.29
+      },
+      "notes": "Late acknowledgement without operating order."
+    },
+    {
+      "event_id": "PNR-2026-005",
+      "domain": "chokepoint_insurance",
+      "actor": "marine war-risk pool",
+      "actor_type": "insurer",
+      "proof_class": "adequate_response",
+      "non_response_score": 32.29,
+      "accountability_tier": "low",
+      "components": {
+        "risk": 0.68,
+        "evidence": 0.76,
+        "delay": 0.15,
+        "jurisdiction": 0.78,
+        "impact": 0.606
+      },
+      "notes": "Response was timely but did not include AU or ASEAN premium-setting representation."
+    },
+    {
+      "event_id": "PNR-2026-006",
+      "domain": "critical_minerals",
+      "actor": "commodity exchange",
+      "actor_type": "exchange",
+      "proof_class": "adequate_response",
+      "non_response_score": 31.13,
+      "accountability_tier": "low",
+      "components": {
+        "risk": 0.7,
+        "evidence": 0.8,
+        "delay": 0.15,
+        "jurisdiction": 0.65,
+        "impact": 0.391
+      },
+      "notes": "Timely response with partial mitigation."
+    }
+  ],
+  "actor_rollups": [
+    {
+      "actor": "AI-bio consortium",
+      "events": 1,
+      "mean_score": 99.6,
+      "max_score": 99.6,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 1,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "platform licensing board",
+      "events": 1,
+      "mean_score": 97.52,
+      "max_score": 97.52,
+      "silent_count": 1,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "central bank working group",
+      "events": 1,
+      "mean_score": 95.34,
+      "max_score": 95.34,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 1,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "LATAM cubesat operator",
+      "events": 1,
+      "mean_score": 94.33,
+      "max_score": 94.33,
+      "silent_count": 1,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "robotics safety lab",
+      "events": 1,
+      "mean_score": 82.69,
+      "max_score": 82.69,
+      "silent_count": 1,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "small-sat regulator",
+      "events": 1,
+      "mean_score": 81.45,
+      "max_score": 81.45,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 1,
+      "top_tier": "critical"
+    },
+    {
+      "actor": "marine war-risk pool",
+      "events": 1,
+      "mean_score": 32.29,
+      "max_score": 32.29,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "low"
+    },
+    {
+      "actor": "commodity exchange",
+      "events": 1,
+      "mean_score": 31.13,
+      "max_score": 31.13,
+      "silent_count": 0,
+      "late_count": 0,
+      "deflective_count": 0,
+      "top_tier": "low"
+    }
+  ],
+  "validation": {
+    "strict": true,
+    "errors": [],
+    "warnings": [],
+    "skipped_rows": []
+  },
+  "boundary": {
+    "legal_certification": false,
+    "production_aox_certified": false
+  }
+}
